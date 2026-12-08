@@ -25,3 +25,5 @@ After a meaningful release, failure, user correction or workflow change, review 
 - Preserve the data store and origin during ordinary app updates. Back up and restore when moving domains.
 - If source art from an earlier deployment cannot be recovered, say so rather than claiming to reproduce it.
 - When a user requests direct app updates, check connector access before proposing manual uploads.
+
+- Treat exercise diagrams as instructional UI: give each movement sufficient screen space, differentiate the figure from equipment, show two meaningful positions with labels, match exact exercise names, and review actual rendered art before calling it improved. Small single-pose pictograms can be illegible on a phone.
