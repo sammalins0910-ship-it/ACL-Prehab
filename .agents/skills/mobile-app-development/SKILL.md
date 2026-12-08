@@ -1,0 +1,27 @@
+---
+name: mobile-app-development
+description: Build, improve, test, deploy and maintain mobile-first web apps and installable PWAs with repeatable, low-friction updates, privacy protection and reliable local data persistence.
+---
+
+# Mobile app development and maintenance
+
+## Workflow
+1. Establish the user's actual goal, device, data needs and existing project. Use existing authorized repository access; inspect current files and branch head before editing. Prefer a small targeted change over rebuilding a working app.
+2. Keep the experience mobile-first: readable text, accessible touch targets, safe-area padding, responsive layout, clear states, usable offline where appropriate.
+3. For static applications prefer a simple static host such as GitHub Pages when it satisfies requirements. Avoid paid agents, unnecessary infrastructure and recurring costs unless requested. Verify current permissions and deployment capabilities rather than assume them.
+4. Separate public source code from private user data. Never commit health logs, backups, credentials, private identifiers or secrets to a public repository. Explain local storage limitations, origin changes and backup/restore. Keep stable storage keys and schema compatibility, test migrations with synthetic data, never clear storage for a visual update.
+5. For PWAs maintain manifest identity, relative paths, icons and service worker scope; bump the shell cache on releases and verify the online and offline update path. Do not tell users to remove installed apps as a first troubleshooting step: this can risk local data.
+6. For exercise visuals use clear, accurate, exercise-specific depictions of equipment and relevant movement positions. Prefer verified references or reviewed original illustrations, not decorative generic stick figures. Unknown exercises should have no misleading demonstration. Clinical guidance must remain separate from illustrations, and injury-specific plans require appropriate clinical review.
+7. Check actual source for privacy, syntax, functional regressions, accessibility, mobile layout and storage compatibility. Test with synthetic records, not the user's private data. Clearly disclose tests that could not be performed.
+8. Publish through authorized repository commits, preferably a single coherent commit. Inspect the deployment result for the exact commit and verify the live URL when possible. Distinguish local edits, repository commits, deployment previews, successful publishing and device testing. Do not claim a change is live without evidence. Avoid asking users for manual ZIP uploads when authorized direct publishing is available.
+9. Keep the same URL for updates unless a migration is explicitly requested. Provide concise release notes, any remaining user action and limitations. Do not promise work outside the current turn.
+
+## Continuous improvement
+After a meaningful release, failure, user correction or workflow change, review what was actually learned. Add concise, transferable and verified lessons to this skill if useful; remove obsolete instructions and commit changes with a clear message. Do not record sensitive user details or raw workout logs here. Distinguish verified facts from hypotheses. Never claim ongoing learning, memory, publishing or monitoring unless the capability actually exists. For future repositories, reuse this skill by copying or explicitly loading it in the new project.
+
+## Lessons from initial setup
+- Repository authorization, repository visibility, and hosting configuration are distinct. Check them before promising automation.
+- A successful hosting build is not the same as a tested phone experience.
+- Preserve the data store and origin during ordinary app updates. Back up and restore when moving domains.
+- If source art from an earlier deployment cannot be recovered, say so rather than claiming to reproduce it.
+- When a user requests direct app updates, check connector access before proposing manual uploads.
