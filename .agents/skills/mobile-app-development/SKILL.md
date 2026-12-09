@@ -27,3 +27,7 @@ After a meaningful release, failure, user correction or workflow change, review 
 - When a user requests direct app updates, check connector access before proposing manual uploads.
 
 - Treat exercise diagrams as instructional UI: give each movement sufficient screen space, differentiate the figure from equipment, show two meaningful positions with labels, match exact exercise names, and review actual rendered art before calling it improved. Small single-pose pictograms can be illegible on a phone.
+
+## Direct updates and saved-plan migrations
+- When asked to update an existing app, edit the actual authorized repository and deploy through its existing publishing pipeline. Do not deliver a local file or ZIP as a substitute; if direct access fails, disclose the blocker. Read the latest repository source, never a stale local copy. Confirm the exact commit and deployment status before saying the app is live.
+- A changed default template does not automatically replace a saved local plan. For intentional programme updates, implement a one-time versioned migration of the affected day only, preserve logs and prior templates, and test the upgrade with synthetic saved data including repeated launches and old backups. Re-review clearance for materially changed clinical plans. Keep storage keys, approved unaffected days and existing art unchanged. Avoid overwriting user data or removing the Home Screen app.
